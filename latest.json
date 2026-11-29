@@ -1,6 +1,6 @@
 {
-  "build": 14,
+  "build": 15,
   "appVersion": "1.0.7",
-  "notes": "Import DXF, PDF, EPS and AI files",
-  "date": "2026-11-29T23:29:42.095Z"
+  "notes": "Modify tab with AI edits, point editing, Figma-style handles",
+  "date": "2026-11-29T23:43:22.623Z"
 }
