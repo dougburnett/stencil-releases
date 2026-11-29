@@ -1,6 +1,6 @@
 {
-  "build": 6,
-  "appVersion": "1.0.2",
-  "notes": "Generate: layered plywood designs with a design assistant",
-  "date": "2026-11-29T21:55:19.042Z"
+  "build": 7,
+  "appVersion": "1.0.3",
+  "notes": "Generate mode, job preview (Option+P), simpler toolbar",
+  "date": "2026-11-29T22:18:22.891Z"
 }
