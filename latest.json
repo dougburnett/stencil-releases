@@ -1,6 +1,6 @@
 {
-  "build": 10,
-  "appVersion": "1.0.4",
-  "notes": "Gang sheets, alignment rod, piece numbers, shared cut lines, tabs",
-  "date": "2026-11-29T22:48:36.567Z"
+  "build": 11,
+  "appVersion": "1.0.5",
+  "notes": "Cut styles, settings sheets, tabs in the title bar, size labels",
+  "date": "2026-11-29T22:57:50.852Z"
 }
