@@ -1,6 +1,6 @@
 {
-  "build": 11,
-  "appVersion": "1.0.5",
-  "notes": "Cut styles, settings sheets, tabs in the title bar, size labels",
-  "date": "2026-11-29T22:57:50.852Z"
+  "build": 12,
+  "appVersion": "1.0.6",
+  "notes": "3D ground and free rotation, sheet size per project, Cmd+W, Generate remembered",
+  "date": "2026-11-29T23:08:00.670Z"
 }
