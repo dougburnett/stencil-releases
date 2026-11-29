@@ -1,6 +1,6 @@
 {
-  "build": 13,
-  "appVersion": "1.0.6",
-  "notes": "Cloud sync (local first), image background options",
-  "date": "2026-11-29T23:15:48.891Z"
+  "build": 14,
+  "appVersion": "1.0.7",
+  "notes": "Import DXF, PDF, EPS and AI files",
+  "date": "2026-11-29T23:29:42.095Z"
 }
