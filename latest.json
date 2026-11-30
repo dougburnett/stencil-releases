@@ -1,6 +1,6 @@
 {
-  "build": 21,
+  "build": 22,
   "appVersion": "1.0.9",
-  "notes": "Jobs are now sent by the app itself, not its window, so a hidden or busy window can't slow a cut. Needs app 1.0.9.",
-  "date": "2026-11-30T14:34:52.668Z"
+  "notes": "Drag cut styles to reorder them; the list is now the order they burn in. Cleaner cut style rows.",
+  "date": "2026-11-30T14:53:41.047Z"
 }
