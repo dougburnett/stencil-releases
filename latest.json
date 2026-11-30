@@ -1,6 +1,6 @@
 {
-  "build": 24,
+  "build": 25,
   "appVersion": "1.0.9",
-  "notes": "Folders are groups you can collapse and expand. Instructions PDF is set in Satoshi.",
-  "date": "2026-11-30T15:27:17.269Z"
+  "notes": "Each project remembers whether it was in Make, Modify or Generate.",
+  "date": "2026-11-30T15:32:47.830Z"
 }
