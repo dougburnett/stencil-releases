@@ -1,6 +1,6 @@
 {
-  "build": 18,
-  "appVersion": "1.0.7",
-  "notes": "Signed download",
-  "date": "2026-11-30T05:59:12.206Z"
+  "build": 19,
+  "appVersion": "1.0.8",
+  "notes": "Resume a stopped job, keep awake, cut order, straight grid lines",
+  "date": "2026-11-30T06:49:38.790Z"
 }
