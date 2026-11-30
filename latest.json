@@ -1,6 +1,6 @@
 {
-  "build": 27,
+  "build": 28,
   "appVersion": "1.0.9",
-  "notes": "Generate makes full 3D designs that slot together, with drawings scored on the parts. Choose Full 3D or Stacked layers under the prompt. Requests keep running when you leave Generate. Stacked designs lie flat by default.",
-  "date": "2026-11-30T17:04:04.071Z"
+  "notes": "Generate now belongs to each project: every project keeps its own design, settings and conversation, and a request keeps running for the project it started in.",
+  "date": "2026-11-30T20:33:44.654Z"
 }
