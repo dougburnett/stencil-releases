@@ -1,6 +1,6 @@
 {
-  "build": 25,
+  "build": 26,
   "appVersion": "1.0.9",
-  "notes": "Each project remembers whether it was in Make, Modify or Generate.",
-  "date": "2026-11-30T15:32:47.830Z"
+  "notes": "Updating works when a newer build has come out since Stencil last checked.",
+  "date": "2026-11-30T15:34:40.017Z"
 }
