@@ -1,6 +1,6 @@
 {
-  "build": 22,
+  "build": 23,
   "appVersion": "1.0.9",
-  "notes": "Drag cut styles to reorder them; the list is now the order they burn in. Cleaner cut style rows.",
-  "date": "2026-11-30T14:53:41.047Z"
+  "notes": "Projects screen with folders and an Archive. Export to LightBurn, DXF, SVG, PDF and EPS, plus an instructions PDF. Satoshi type.",
+  "date": "2026-11-30T15:19:52.980Z"
 }
