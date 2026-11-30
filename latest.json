@@ -1,6 +1,6 @@
 {
-  "build": 28,
+  "build": 29,
   "appVersion": "1.0.9",
-  "notes": "Generate now belongs to each project: every project keeps its own design, settings and conversation, and a request keeps running for the project it started in.",
-  "date": "2026-11-30T20:33:44.654Z"
+  "notes": "Fixes Generate saying something went wrong talking to the assistant.",
+  "date": "2026-11-30T23:24:30.870Z"
 }
