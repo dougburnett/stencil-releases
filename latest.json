@@ -1,6 +1,6 @@
 {
-  "build": 33,
+  "build": 34,
   "appVersion": "1.0.9",
-  "notes": "Adds drawing with AI to the Modify page: click Add scales, or describe a line design, and it is drawn on your parts for the laser to score.",
-  "date": "2026-12-04T06:32:28.745Z"
+  "notes": "Modify now finds gaps of every size and fits them all to your wood at once. Imported line drawings always come in on Cut instead of sometimes filled in.",
+  "date": "2026-12-04T14:09:28.873Z"
 }
