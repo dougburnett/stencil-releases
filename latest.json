@@ -1,6 +1,6 @@
 {
-  "build": 35,
+  "build": 36,
   "appVersion": "1.0.9",
-  "notes": "In Modify, click a gap to change just that one: type its width and press Update.",
-  "date": "2026-12-04T14:17:10.086Z"
+  "notes": "Lock a cut style to keep what is on it when you change a group. Command-click selects one line inside a group.",
+  "date": "2026-12-04T14:44:17.059Z"
 }
