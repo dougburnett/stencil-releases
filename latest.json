@@ -1,6 +1,6 @@
 {
-  "build": 32,
+  "build": 33,
   "appVersion": "1.0.9",
-  "notes": "Resize a group or several selected objects together: drag a corner or side of the box, or type a width or height.",
-  "date": "2026-12-04T06:15:35.126Z"
+  "notes": "Adds drawing with AI to the Modify page: click Add scales, or describe a line design, and it is drawn on your parts for the laser to score.",
+  "date": "2026-12-04T06:32:28.745Z"
 }
