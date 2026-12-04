@@ -1,6 +1,6 @@
 {
-  "build": 31,
+  "build": 32,
   "appVersion": "1.0.9",
-  "notes": "Adds Optimize layout to the Make page: it fits parts together by their real shape to use as little of the sheet as possible. It replaces Arrange.",
-  "date": "2026-12-04T06:05:32.686Z"
+  "notes": "Resize a group or several selected objects together: drag a corner or side of the box, or type a width or height.",
+  "date": "2026-12-04T06:15:35.126Z"
 }
