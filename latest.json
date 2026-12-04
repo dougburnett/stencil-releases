@@ -1,6 +1,6 @@
 {
-  "build": 30,
+  "build": 31,
   "appVersion": "1.0.9",
-  "notes": "Opens CorelDRAW (.cdr) files: use Open, Import, or drag one onto the bed. Text comes in as editable text.",
-  "date": "2026-12-04T05:48:39.066Z"
+  "notes": "Adds Optimize layout to the Make page: it fits parts together by their real shape to use as little of the sheet as possible. It replaces Arrange.",
+  "date": "2026-12-04T06:05:32.686Z"
 }
