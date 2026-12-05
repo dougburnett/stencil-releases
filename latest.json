@@ -1,6 +1,6 @@
 {
-  "build": 37,
-  "appVersion": "1.0.9",
-  "notes": "Edits made on two devices are both kept. Watch a running job from another device. Edit text on the canvas, SHX fonts, piece numbers, instructions with photo and steps, and a minimum number of tabs per piece.",
-  "date": "2026-12-04T15:48:12.611Z"
+  "build": 38,
+  "appVersion": "1.0.10",
+  "notes": "Double-click a LightBurn file in Finder to open it in Stencil.",
+  "date": "2026-12-05T00:27:26.417Z"
 }
