@@ -1,6 +1,6 @@
 {
-  "build": 43,
+  "build": 44,
   "appVersion": "1.0.10",
-  "notes": "Projects with more than one canvas show up again on older Macs (the canvas was blank there).",
-  "date": "2026-12-16T23:04:22.576Z"
+  "notes": "Round a rectangle's corners with Corner radius in the Object panel. Bring forward, send backward, bring to front and send to back from the Object panel, the right-click menu, or Figma's shortcuts (⌘] ⌘[ ⌥⌘] ⌥⌘[).",
+  "date": "2026-12-16T23:59:00.960Z"
 }
