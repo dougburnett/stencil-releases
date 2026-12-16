@@ -1,6 +1,6 @@
 {
-  "build": 41,
+  "build": 42,
   "appVersion": "1.0.10",
-  "notes": "Press U to switch sizes between inches and millimeters. There's also a Units choice in Global Settings → App.",
-  "date": "2026-12-16T15:58:01.288Z"
+  "notes": "A project can hold several canvases side by side. Add one with the + next to the last canvas (or Shift+N), drag a canvas by its name to move it, and right-click to rename or delete it. The canvas with the orange outline is the one that prints: Frame, Start, Preview and Export use only what's on it. Optimize layout moves parts that don't fit onto another canvas.",
+  "date": "2026-12-16T16:09:36.808Z"
 }
