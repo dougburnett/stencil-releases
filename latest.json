@@ -1,6 +1,6 @@
 {
-  "build": 40,
+  "build": 41,
   "appVersion": "1.0.10",
-  "notes": "Connecting a laser keeps the bed size you set. Hide cut styles in a single project with the eye in Project Settings.",
-  "date": "2026-12-05T01:23:27.042Z"
+  "notes": "Press U to switch sizes between inches and millimeters. There's also a Units choice in Global Settings → App.",
+  "date": "2026-12-16T15:58:01.288Z"
 }
