@@ -1,6 +1,6 @@
 {
-  "build": 44,
+  "build": 45,
   "appVersion": "1.0.10",
-  "notes": "Round a rectangle's corners with Corner radius in the Object panel. Bring forward, send backward, bring to front and send to back from the Object panel, the right-click menu, or Figma's shortcuts (⌘] ⌘[ ⌥⌘] ⌥⌘[).",
-  "date": "2026-12-16T23:59:00.960Z"
+  "notes": "Shared lines are cut once: when two parts sit edge to edge (closer than 0.1 mm), the shared edge is burned once instead of twice. Turn it off in the job preview. Objects outside the printing canvas are left out of the job and its time. Move to project in the right-click menu opens a picker with a search box.",
+  "date": "2026-12-17T01:54:51.687Z"
 }
